@@ -1,0 +1,9 @@
+
+$brand: rgba(237, 58, 58, 0.969);
+$space: 8px;
+
+
+@mixin card($pad: 24px) {
+    padding: $pad;
+    border-radius: 12px;
+}

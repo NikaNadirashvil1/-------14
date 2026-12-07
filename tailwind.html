@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasta Osteria - Tailwind</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<style type="text/tailwindcss">
+
+    /* CUSTOM THEME */
+    @theme {
+        --color-brand: #7c6cff;
+        --radius-card: 16px;
+    }
+
+</style>
+
+<style>
+
+    /* Traditional CSS Animation */
+    @keyframes pulse-soft {
+        0%, 100% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.05);
+        }
+    }
+
+    .pulse-soft {
+        animation: pulse-soft 2s ease-in-out infinite;
+    }
+
+</style>
+
+</head>
+
+
+<body class="bg-gray-100 font-sans">
+
+    <!-- HEADER -->
+    <header class="bg-amber-100 p-6 shadow-md">
+
+        <h1 class="text-3xl font-bold text-center text-amber-900 mb-6">
+            Pasta Osteria
+        </h1>
+
+        <!-- Mobile-first: ელემენტები პატარა ეკრანზე ვერტიკალურად,
+             ხოლო დიდ ეკრანზე ჰორიზონტალურად ლაგდება. -->
+        <nav class="flex flex-col md:flex-row justify-center items-center gap-4">
+
+            <a href="#" class="bg-amber-700 text-white px-5 py-2 rounded-xl hover:bg-amber-900">
+                მთავარი
+            </a>
+
+            <a href="#" class="bg-amber-700 text-white px-5 py-2 rounded-xl hover:bg-amber-900">
+                მენიუ
+            </a>
+
+            <a href="#" class="bg-amber-700 text-white px-5 py-2 rounded-xl hover:bg-amber-900">
+                კონტაქტი
+            </a>
+
+            <a href="#" class="hidden md:block bg-amber-700 text-white px-5 py-2 rounded-xl">
+                ჩვენს შესახებ
+            </a>
+
+        </nav>
+
+<style type="text/tailwindcss">
+
+    /* CUSTOM THEME */
+    @theme {
+        --color-brand: #7c6cff;
+        --radius-card: 16px;
+    }
+
+</style>
+
+
+    </header>
+
+
+    <!-- MENU SECTION -->
+    <main class="max-w-6xl mx-auto p-6">
+
+        <h2 class="text-3xl font-bold text-center text-amber-900 mb-8">
+            ჩვენი მენიუ
+        </h2>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <!-- CARD 1 -->
+            <div class="p-5 border border-gray-300 rounded-xl shadow-md bg-white">
+
+                <div class="bg-amber-100 rounded-xl p-8 text-center text-5xl">
+                    🍝
+                </div>
+
+                <h3 class="text-xl font-bold mt-4 mb-2">
+                    იტალიური პასტა
+                </h3>
+
+                <p class="text-gray-600 mb-4">
+                    ტრადიციული იტალიური პასტა უგემრიელესი სოუსით.
+                </p>
+
+                <p class="text-amber-800 font-bold text-lg mb-4">
+                    35 ₾
+                </p>
+
+                <button class="bg-amber-700 text-white px-6 py-2 rounded-xl hover:bg-amber-900 transition">
+                    შეკვეთა
+                </button>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="p-5 border border-gray-300 rounded-xl shadow-md bg-white">
+
+                <div class="bg-amber-100 rounded-xl p-8 text-center text-5xl">
+                    🍕
+                </div>
+
+                <h3 class="text-xl font-bold mt-4 mb-2">
+                    იტალიური პიცა
+                </h3>
+
+                <p class="text-gray-600 mb-4">
+                    ახალი ინგრედიენტებით მომზადებული იტალიური პიცა.
+                </p>
+
+                <p class="text-amber-800 font-bold text-lg mb-4">
+                    30 ₾
+                </p>
+
+                <button class="bg-amber-700 text-white px-6 py-2 rounded-xl hover:bg-amber-900 transition">
+                    შეკვეთა
+                </button>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+            <div class="p-5 border border-gray-300 rounded-xl shadow-md bg-white">
+
+                <div class="bg-amber-100 rounded-xl p-8 text-center text-5xl">
+                    🍰
+                </div>
+
+                <h3 class="text-xl font-bold mt-4 mb-2">
+                    იტალიური დესერტი
+                </h3>
+
+                <p class="text-gray-600 mb-4">
+                    ტკბილი და გემრიელი დესერტი იტალიური სამზარეულოდან.
+                </p>
+
+                <p class="text-amber-800 font-bold text-lg mb-4">
+                    20 ₾
+                </p>
+
+                <button class="bg-amber-700 text-white px-6 py-2 rounded-xl hover:bg-amber-900 transition">
+                    შეკვეთა
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- STATE VARIANTS SECTION -->
+    <section class="max-w-6xl mx-auto p-6">
+
+        <h2 class="text-3xl font-bold text-center text-amber-900 mb-8">
+            State Variants
+        </h2>
+
+        <!-- 1. HOVER, FOCUS AND DISABLED -->
+
+        <div class="bg-white p-6 rounded-xl shadow-md mb-8">
+
+            <h3 class="text-xl font-bold mb-4">
+                ღილაკების მდგომარეობები
+            </h3>
+
+            <div class="flex flex-wrap gap-4">
+
+                <button
+                    class="px-5 py-3 rounded-lg bg-blue-600 text-white font-semibold
+                    hover:bg-blue-800
+                    focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-300
+                    disabled:opacity-50 disabled:cursor-not-allowed">
+
+                    აქტიური ღილაკი
+
+                </button>
+
+                <button
+                    disabled
+                    class="px-5 py-3 rounded-lg bg-blue-600 text-white font-semibold
+                    hover:bg-blue-800
+                    focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-300
+                    disabled:opacity-50 disabled:cursor-not-allowed">
+
+                    გათიშული ღილაკი
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- 2. GROUP HOVER -->
+
+        <div class="bg-white p-6 rounded-xl shadow-md mb-8">
+
+            <h3 class="text-xl font-bold mb-4">
+                Group Hover
+            </h3>
+
+            <a href="#"
+                class="group flex items-center justify-between gap-4 p-5 border border-gray-300 rounded-xl hover:bg-blue-50 transition">
+
+                <div>
+                    <h4 class="font-bold text-lg group-hover:text-blue-700 transition">
+                        ჩვენი რესტორანი
+                    </h4>
+
+                    <p class="text-gray-600 mt-2">
+                        გაეცანი ჩვენს იტალიურ სამზარეულოს.
+                    </p>
+                </div>
+
+                <span class="text-2xl group-hover:translate-x-2 transition">
+                    →
+                </span>
+
+            </a>
+
+        </div>
+
+
+        <!-- 3. KEYBOARD FOCUS -->
+
+        <div class="bg-white p-6 rounded-xl shadow-md">
+
+            <h3 class="text-xl font-bold mb-4">
+                Keyboard Focus
+            </h3>
+
+            <p class="text-gray-600 mb-4">
+                გამოიყენე TAB ღილაკი ქვემოთ მოცემულ ელემენტებზე გადასასვლელად.
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+
+                <a href="#"
+                    class="px-5 py-3 bg-amber-700 text-white rounded-lg
+                    focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300">
+
+                    მთავარი
+
+                </a>
+
+                <a href="#"
+                    class="px-5 py-3 bg-amber-700 text-white rounded-lg
+                    focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300">
+
+                    მენიუ
+
+                </a>
+
+                <a href="#"
+                    class="px-5 py-3 bg-amber-700 text-white rounded-lg
+                    focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300">
+
+                    კონტაქტი
+
+                </a>
+
+            </div>
+
+            <!-- Focus სტილი არ უნდა წავშალოთ,
+                 რადგან კლავიატურის მომხმარებელს ეხმარება
+                 გაიგოს, რომელ ელემენტზე იმყოფება. -->
+
+        </div>
+
+    </section>
+
+    <!-- THEME AND TRADITIONAL CSS SECTION -->
+
+    <section class="max-w-6xl mx-auto p-6">
+
+        <h2 class="text-3xl font-bold text-center text-brand mb-8">
+            Theme & Traditional CSS
+        </h2>
+
+        <!-- BRAND THEME CARD -->
+        <div class="bg-brand text-white rounded-card p-6 shadow-md mb-8">
+
+            <h3 class="text-2xl font-bold mb-3">
+                Custom Theme
+            </h3>
+
+            <p class="mb-4">
+                ეს ბარათი იყენებს Tailwind-ის საკუთარ ფერს და მომრგვალებულ კუთხეებს.
+            </p>
+
+            <button class="bg-white text-brand px-5 py-3 rounded-card font-bold hover:opacity-80 transition">
+                გაიგე მეტი
+            </button>
+
+        </div>
+
+
+        <!-- TRADITIONAL CSS ANIMATION -->
+        <div class="bg-white p-6 rounded-card shadow-md mb-8">
+
+            <h3 class="text-xl font-bold mb-4">
+                Traditional CSS Animation
+            </h3>
+
+            <div class="flex justify-center p-6">
+
+                <div class="bg-brand text-white px-8 py-5 rounded-card font-bold pulse-soft">
+                    Pasta Osteria
+                </div>
+
+            </div>
+
+            <!-- pulse-soft ანიმაცია ელემენტს ნელა ადიდებს და ამცირებს -->
+
+        </div>
+
+
+        <!-- CUSTOM THEME EXAMPLE -->
+        <div class="border-2 border-brand rounded-card p-6">
+
+            <h3 class="text-xl font-bold text-brand mb-3">
+                Brand Colors
+            </h3>
+
+            <p class="text-gray-700">
+                Tailwind-ის ფერი და კუთხეების მომრგვალება
+                ერთი ადგილიდან იმართება @theme-ის საშუალებით.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+
+    <!-- FOOTER -->
+    <footer class="bg-amber-100 text-center p-6 mt-10">
+        <p class="text-amber-900 font-semibold">
+            © 2026 Pasta Osteria
+        </p>
+    </footer>
+
+</body>
+</html>
